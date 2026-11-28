@@ -44,11 +44,12 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 ## Latest open roles
 
 <!-- JOBS:START -->
-**1378 open remote roles** across 4 platforms: micro1 (589), Mercor (436), Turing (351), Alignerr (2).
-The newest 50 are below. Updated 27 Nov 2026.
+**1379 open remote roles** across 4 platforms: micro1 (589), Mercor (437), Turing (351), Alignerr (2).
+The newest 50 are below. Updated 28 Nov 2026.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
+| [Senior 3D Creative Technologist (Real-time 3D and Web)](https://www.aiworkexpert.com/jobs/mercor-senior-3d-creative-technologist-real-time-3d-and-web) | Mercor | $80-$110/h | 26 Nov 2026 |
 | [Robotics Data Collection Specialist](https://www.aiworkexpert.com/jobs/micro1-robotics-data-collection-specialist) | micro1 | $20-$40/h | 21 Nov 2026 |
 | [Generalist (Canada)](https://www.aiworkexpert.com/jobs/micro1-generalist-canada) | micro1 | $30-$49/h | 21 Nov 2026 |
 | [Generalist (United Kingdom)](https://www.aiworkexpert.com/jobs/micro1-generalist-united-kingdom) | micro1 | $30-$49/h | 21 Nov 2026 |
@@ -98,7 +99,6 @@ The newest 50 are below. Updated 27 Nov 2026.
 | [Healthcare Payer Landscape & Reimbursement Analyst (RCM)](https://www.aiworkexpert.com/jobs/mercor-healthcare-payer-landscape-and-reimbursement-analyst-rcm) | Mercor | $95/h | 17 Nov 2026 |
 | [Clinical Documentation & Medical Necessity Reviewer (RN/LPN)](https://www.aiworkexpert.com/jobs/mercor-clinical-documentation-and-medical-necessity-reviewer-rn-lpn) | Mercor | $68/h | 17 Nov 2026 |
 | [BA - Generalist (English + Creative data annotation) - II](https://www.aiworkexpert.com/jobs/turing-ba-generalist-english-plus-creative-data-annotation-ii) | Turing | Not stated | 17 Nov 2026 |
-| [Visual Content Evaluator](https://www.aiworkexpert.com/jobs/micro1-visual-content-evaluator-2) | micro1 | $21-$45/h | 17 Nov 2026 |
 <!-- JOBS:END -->
 
 Browse every open role with filters: [aiworkexpert.com/jobs](https://www.aiworkexpert.com/jobs).
