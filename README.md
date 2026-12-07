@@ -44,8 +44,8 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 ## Latest open roles
 
 <!-- JOBS:START -->
-**1381 open remote roles** across 4 platforms: micro1 (589), Mercor (439), Turing (351), Alignerr (2).
-The newest 50 are below. Updated 06 Dec 2026.
+**1383 open remote roles** across 4 platforms: micro1 (589), Mercor (441), Turing (351), Alignerr (2).
+The newest 50 are below. Updated 07 Dec 2026.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
@@ -72,8 +72,10 @@ The newest 50 are below. Updated 06 Dec 2026.
 | [Telecommunications Customer Support Specialist](https://www.aiworkexpert.com/jobs/micro1-telecommunications-customer-support-specialist) | micro1 | $18-$28/h | 20 Nov 2026 |
 | [Retail Customer Support Specialist](https://www.aiworkexpert.com/jobs/micro1-retail-customer-support-specialist) | micro1 | $18-$28/h | 20 Nov 2026 |
 | [Airline Customer Service Specialist](https://www.aiworkexpert.com/jobs/micro1-airline-customer-service-specialist) | micro1 | $18-$28/h | 20 Nov 2026 |
+| [Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-architecture-landscape-interior-trade-show-design-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-astrophysics-high-energy-physics-plasma-fluids-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-quantum-computing-algorithms-error-correction-circuits-control-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
+| [Product Design & 3D Rendering (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-product-design-3d-rendering-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Senior Hematologist-Oncologist](https://www.aiworkexpert.com/jobs/micro1-senior-hematologist-oncologist) | micro1 | $220-$250/h | 19 Nov 2026 |
 | [Hematology/Oncology Physician](https://www.aiworkexpert.com/jobs/micro1-hematology-oncology-physician-2) | micro1 | $180-$220/h | 19 Nov 2026 |
 | [Principal Cybersecurity Expert](https://www.aiworkexpert.com/jobs/turing-principal-cybersecurity-expert) | Turing | Not stated | 19 Nov 2026 |
@@ -97,8 +99,6 @@ The newest 50 are below. Updated 06 Dec 2026.
 | [Professional Shopper](https://www.aiworkexpert.com/jobs/micro1-professional-shopper) | micro1 | $20-$44/h | 18 Nov 2026 |
 | [Category Manager](https://www.aiworkexpert.com/jobs/micro1-category-manager) | micro1 | $20-$44/h | 18 Nov 2026 |
 | [Professional Photographer – Sony A1 II (Remote, Project-Based)](https://www.aiworkexpert.com/jobs/micro1-professional-photographer-sony-a1-ii-remote-project-based) | micro1 | Not stated | 17 Nov 2026 |
-| [Scientific Computing / Research Engineering Expert — Engineering](https://www.aiworkexpert.com/jobs/turing-scientific-computing-research-engineering-expert-engineering-2) | Turing | Not stated | 17 Nov 2026 |
-| [Healthcare Payer Landscape & Reimbursement Analyst (RCM)](https://www.aiworkexpert.com/jobs/mercor-healthcare-payer-landscape-and-reimbursement-analyst-rcm) | Mercor | $95/h | 17 Nov 2026 |
 <!-- JOBS:END -->
 
 Browse every open role with filters: [aiworkexpert.com/jobs](https://www.aiworkexpert.com/jobs).
