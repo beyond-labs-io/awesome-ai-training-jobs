@@ -44,8 +44,8 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 ## Latest open roles
 
 <!-- JOBS:START -->
-**442 open remote roles** across 4 platforms: micro1 (237), Turing (158), Mercor (45), Alignerr (2).
-The newest 50 are below. Updated 15 Dec 2026.
+**425 open remote roles** across 3 platforms: micro1 (234), Turing (158), Mercor (33).
+The newest 50 are below. Updated 16 Dec 2026.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
