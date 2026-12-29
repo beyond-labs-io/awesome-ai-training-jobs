@@ -44,12 +44,11 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 ## Latest open roles
 
 <!-- JOBS:START -->
-**129 open remote roles** across 3 platforms: micro1 (69), Turing (53), Mercor (7).
-The newest 50 are below. Updated 28 Dec 2026.
+**100 open remote roles** across 3 platforms: Turing (53), micro1 (41), Mercor (6).
+The newest 50 are below. Updated 29 Dec 2026.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
-| [Senior 3D Creative Technologist (Real-time 3D and Web)](https://www.aiworkexpert.com/jobs/mercor-senior-3d-creative-technologist-real-time-3d-and-web) | Mercor | $80-$110/h | 26 Nov 2026 |
 | [Architecture, Landscape & Interior / Trade Show Design (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-architecture-landscape-interior-trade-show-design-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Astrophysics, High-Energy Physics & Plasma / Fluids (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-astrophysics-high-energy-physics-plasma-fluids-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Quantum Computing (Algorithms, Error Correction, Circuits & Control) (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-quantum-computing-algorithms-error-correction-circuits-control-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
@@ -99,6 +98,7 @@ The newest 50 are below. Updated 28 Dec 2026.
 | [Pod Lead — Chemistry(Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-chemistryterminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
 | [Pod Lead — Material Sciences (Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-material-sciences-terminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
 | [Pod lead - Math (Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-math-terminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
+| [Image Annotation QA](https://www.aiworkexpert.com/jobs/turing-image-annotation-qa-2) | Turing | Not stated | 01 Nov 2026 |
 <!-- JOBS:END -->
 
 Browse every open role with filters: [aiworkexpert.com/jobs](https://www.aiworkexpert.com/jobs).
