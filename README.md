@@ -44,8 +44,8 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 ## Latest open roles
 
 <!-- JOBS:START -->
-**69 open remote roles** across 3 platforms: Turing (53), micro1 (10), Mercor (6).
-The newest 50 are below. Updated 31 Dec 2026.
+**6 open remote roles** across 1 platforms: Mercor (6).
+The newest 6 are below. Updated 01 Jan 2027.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
@@ -55,50 +55,6 @@ The newest 50 are below. Updated 31 Dec 2026.
 | [Product Design & 3D Rendering (Must own MacBook)](https://www.aiworkexpert.com/jobs/mercor-product-design-3d-rendering-must-own-macbook) | Mercor | $40-$140/h | 20 Nov 2026 |
 | [Architectural & Interior Visualization Specialist (AI Evaluation)](https://www.aiworkexpert.com/jobs/mercor-architectural-interior-visualization-specialist-ai-evaluation) | Mercor | $70-$120/h | 05 Nov 2026 |
 | [3D Generalist: Modeling, Rigging & Animation (AI Evaluation)](https://www.aiworkexpert.com/jobs/mercor-3d-generalist-modeling-rigging-animation-ai-evaluation) | Mercor | $70-$120/h | 05 Nov 2026 |
-| [Project Lead - AI Training](https://www.aiworkexpert.com/jobs/turing-project-lead-ai-training) | Turing | Not stated | 01 Nov 2026 |
-| [Senior Software Engineer - AI Evaluation / Coding Agents ($100-150/hr)](https://www.aiworkexpert.com/jobs/turing-senior-software-engineer-ai-evaluation-coding-agents-100-150hr) | Turing | Not stated | 01 Nov 2026 |
-| [Personal Account Generalist Raters (Android Smartphone Users)](https://www.aiworkexpert.com/jobs/turing-personal-account-generalist-raters-android-smartphone-users) | Turing | Not stated | 01 Nov 2026 |
-| [AI Benchmark & Red-Teaming Specialist](https://www.aiworkexpert.com/jobs/turing-ai-benchmark-red-teaming-specialist) | Turing | Not stated | 01 Nov 2026 |
-| [Digital Imaging Specialist/ Digital Artist](https://www.aiworkexpert.com/jobs/turing-digital-imaging-specialist-digital-artist) | Turing | Not stated | 01 Nov 2026 |
-| [Tooling Engineer](https://www.aiworkexpert.com/jobs/turing-tooling-engineer) | Turing | Not stated | 01 Nov 2026 |
-| [Audio/Voice/Annotation Trainer - Russian Language](https://www.aiworkexpert.com/jobs/turing-audiovoiceannotation-trainer-russian-language) | Turing | Not stated | 01 Nov 2026 |
-| [Audio/Voice/Annotation Trainer - German Language](https://www.aiworkexpert.com/jobs/turing-audiovoiceannotation-trainer-german-language) | Turing | Not stated | 01 Nov 2026 |
-| [Audio/Voice/Annotation Trainer - Italian Language](https://www.aiworkexpert.com/jobs/turing-audiovoiceannotation-trainer-italian-language) | Turing | Not stated | 01 Nov 2026 |
-| [AI Trainer - Data Annotation Specialist (Safety)](https://www.aiworkexpert.com/jobs/turing-ai-trainer-data-annotation-specialist-safety) | Turing | Not stated | 01 Nov 2026 |
-| [Image Annotation QA](https://www.aiworkexpert.com/jobs/turing-image-annotation-qa) | Turing | Not stated | 01 Nov 2026 |
-| [Clinical & Health Specialist](https://www.aiworkexpert.com/jobs/turing-clinical-health-specialist) | Turing | Not stated | 01 Nov 2026 |
-| [Music Professionals](https://www.aiworkexpert.com/jobs/turing-music-professionals) | Turing | Not stated | 01 Nov 2026 |
-| [Political Scientists / Policy Analysts — Senior Expert](https://www.aiworkexpert.com/jobs/turing-political-scientists-policy-analysts-senior-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Marketing, Media & Content Specialist](https://www.aiworkexpert.com/jobs/turing-marketing-media-content-specialist) | Turing | Not stated | 01 Nov 2026 |
-| [Hardware Design Engineer – KiCad, PCB Design and Verification Expert](https://www.aiworkexpert.com/jobs/turing-hardware-design-engineer-kicad-pcb-design-and-verification-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Senior Accountants & Auditors (APAC/MEA & NA)](https://www.aiworkexpert.com/jobs/turing-senior-accountants-auditors-apacmea-na) | Turing | Not stated | 01 Nov 2026 |
-| [AI Safety Annotation Reviewer](https://www.aiworkexpert.com/jobs/turing-ai-safety-annotation-reviewer) | Turing | Not stated | 01 Nov 2026 |
-| [Merchandising / Category Managers Specialist](https://www.aiworkexpert.com/jobs/turing-merchandising-category-managers-specialist) | Turing | Not stated | 01 Nov 2026 |
-| [Commercial / Go-to-Market Specialist](https://www.aiworkexpert.com/jobs/turing-commercial-go-to-market-specialist) | Turing | Not stated | 01 Nov 2026 |
-| [Tooling Engineer](https://www.aiworkexpert.com/jobs/turing-tooling-engineer-2) | Turing | Not stated | 01 Nov 2026 |
-| [Domain Expert: Earth Science](https://www.aiworkexpert.com/jobs/turing-domain-expert-earth-science) | Turing | Not stated | 01 Nov 2026 |
-| [Audio Video Annotator](https://www.aiworkexpert.com/jobs/turing-audio-video-annotator) | Turing | Not stated | 01 Nov 2026 |
-| [Retail / Consumer Banking Expert](https://www.aiworkexpert.com/jobs/turing-retail-consumer-banking-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Personal / Consumer Lending Expert](https://www.aiworkexpert.com/jobs/turing-personal-consumer-lending-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Mortgage & Home Lending Expert](https://www.aiworkexpert.com/jobs/turing-mortgage-home-lending-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Corporate Banking Expert](https://www.aiworkexpert.com/jobs/turing-corporate-banking-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Commercial Banking Expert](https://www.aiworkexpert.com/jobs/turing-commercial-banking-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Context Elicitation & Conversation Evaluation Specialists](https://www.aiworkexpert.com/jobs/turing-context-elicitation-conversation-evaluation-specialists) | Turing | Not stated | 01 Nov 2026 |
-| [Computational Protein Design Expert](https://www.aiworkexpert.com/jobs/turing-computational-protein-design-expert) | Turing | Not stated | 01 Nov 2026 |
-| [Senior DevOps Engineer (Cloud Infrastructure, CI/CD, LLMOps)](https://www.aiworkexpert.com/jobs/turing-senior-devops-engineer-cloud-infrastructure-cicd-llmops) | Turing | Not stated | 01 Nov 2026 |
-| [Video Annotator](https://www.aiworkexpert.com/jobs/turing-video-annotator) | Turing | Not stated | 01 Nov 2026 |
-| [Academic - Subject Matter Expert](https://www.aiworkexpert.com/jobs/turing-academic-subject-matter-expert) | Turing | Not stated | 01 Nov 2026 |
-| [SWE Bench Engineer - Rust](https://www.aiworkexpert.com/jobs/turing-swe-bench-engineer-rust) | Turing | Not stated | 01 Nov 2026 |
-| [SWE Bench Engineer - Golang](https://www.aiworkexpert.com/jobs/turing-swe-bench-engineer-golang) | Turing | Not stated | 01 Nov 2026 |
-| [Gemini App Experts (Education Domain)](https://www.aiworkexpert.com/jobs/turing-gemini-app-experts-education-domain) | Turing | Not stated | 01 Nov 2026 |
-| [ML/AI Systems Engineer](https://www.aiworkexpert.com/jobs/turing-mlai-systems-engineer) | Turing | Not stated | 01 Nov 2026 |
-| [AI Trainer - Data Annotation Specialist (Safety)](https://www.aiworkexpert.com/jobs/turing-ai-trainer-data-annotation-specialist-safety-2) | Turing | Not stated | 01 Nov 2026 |
-| [Quality Analyst-Multimodality](https://www.aiworkexpert.com/jobs/turing-quality-analyst-multimodality) | Turing | Not stated | 01 Nov 2026 |
-| [Pod Lead — Physics(Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-physicsterminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
-| [Pod Lead — Chemistry(Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-chemistryterminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
-| [Pod Lead — Material Sciences (Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-material-sciences-terminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
-| [Pod lead - Math (Terminal Bench Science)](https://www.aiworkexpert.com/jobs/turing-pod-lead-math-terminal-bench-science) | Turing | Not stated | 01 Nov 2026 |
-| [Image Annotation QA](https://www.aiworkexpert.com/jobs/turing-image-annotation-qa-2) | Turing | Not stated | 01 Nov 2026 |
 <!-- JOBS:END -->
 
 Browse every open role with filters: [aiworkexpert.com/jobs](https://www.aiworkexpert.com/jobs).
