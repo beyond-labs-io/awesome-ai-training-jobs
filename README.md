@@ -45,7 +45,7 @@ Compare two platforms side by side: [AI Work Expert comparisons](https://www.aiw
 
 <!-- JOBS:START -->
 **6 open remote roles** across 1 platforms: Mercor (6).
-The newest 6 are below. Updated 01 Jan 2027.
+The newest 6 are below. Updated 02 Jan 2027.
 
 | Role | Platform | Pay | Posted |
 |---|---|---|---|
